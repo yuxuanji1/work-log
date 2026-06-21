@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>乌托邦 · Utopia</title>
+  <meta name="description" content="探索理想世界 — 一个关于乌托邦的交互体验">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 粒子画布 -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- 模式切换 -->
+  <button id="themeToggle" class="theme-toggle" aria-label="切换昼夜模式">
+    <span class="icon-sun">☀️</span>
+    <span class="icon-moon">🌙</span>
+  </button>
+
+  <!-- 主内容 -->
+  <main>
+    <!-- 英雄区 -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1 class="title">
+          <span class="title-line">乌 托 邦</span>
+          <span class="subtitle">U T O P I A</span>
+        </h1>
+        <p class="hero-quote" id="heroQuote">「这里没有边界，只有地平线。」</p>
+        <div class="scroll-indicator">
+          <span>向下探索</span>
+          <div class="scroll-arrow">↓</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 理念区 -->
+    <section class="section concept" id="concept">
+      <div class="section-inner">
+        <h2 class="section-title fade-in">什么是乌托邦？</h2>
+        <div class="concept-grid">
+          <div class="concept-card fade-in">
+            <div class="card-icon">🌱</div>
+            <h3>自由</h3>
+            <p>每个人都能成为自己的主人，不受恐惧与压迫的束缚。</p>
+          </div>
+          <div class="concept-card fade-in">
+            <div class="card-icon">🤝</div>
+            <h3>平等</h3>
+            <p>不以出身论价值，每一份尊严都值得被尊重。</p>
+          </div>
+          <div class="concept-card fade-in">
+            <div class="card-icon">💡</div>
+            <h3>创造</h3>
+            <p>在丰饶中激发灵感，每个人都是意义的创造者。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 语录轮播区 -->
+    <section class="section quotes" id="quotes">
+      <div class="section-inner">
+        <h2 class="section-title fade-in">思想者的光芒</h2>
+        <div class="carousel" id="quoteCarousel">
+          <div class="carousel-track" id="carouselTrack">
+            <div class="quote-slide">
+              <blockquote>「乌托邦存在于地平线上。我向前走两步，它后退两步。我向前走十步，它又后退十步。那乌托邦有什么用呢？它让我们一直向前走。」</blockquote>
+              <cite>— Eduardo Galeano</cite>
+            </div>
+            <div class="quote-slide">
+              <blockquote>「一张地图如果不能包含乌托邦，那它甚至不值得一看。」</blockquote>
+              <cite>— Oscar Wilde</cite>
+            </div>
+            <div class="quote-slide">
+              <blockquote>「进步就是乌托邦的实现。」</blockquote>
+              <cite>— Oscar Wilde</cite>
+            </div>
+            <div class="quote-slide">
+              <blockquote>「理想是指路明灯。没有理想，就没有坚定的方向。」</blockquote>
+              <cite>— 列夫·托尔斯泰</cite>
+            </div>
+            <div class="quote-slide">
+              <blockquote>「世界上最快乐的事，莫过于为理想而奋斗。」</blockquote>
+              <cite>— 苏格拉底</cite>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </section>
+
+    <!-- 行动号召 -->
+    <section class="section cta" id="cta">
+      <div class="section-inner">
+        <h2 class="section-title fade-in">你的乌托邦</h2>
+        <p class="fade-in">理想不是等待的未来，而是你今天选择成为的样子。</p>
+        <div class="cta-form fade-in">
+          <input type="text" id="dreamInput" class="dream-input" placeholder="如果世界可以改变一件事，那会是……" maxlength="100">
+          <button id="dreamSubmit" class="dream-btn">种下理想</button>
+        </div>
+        <div class="dreams-wall" id="dreamsWall"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer>
+    <p>© 2025 乌托邦 · Utopia — 理想的种子，由你种下。</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
